@@ -18,7 +18,7 @@ The contact form uses Netlify Forms (`data-netlify="true"`). After the first suc
 3. In site settings, add a form submission email notification and enter **aliyu.aminu@apexcareerconnectorg.com** as the recipient email address. (Use the exact address `aliyu.aminu@apexcareerconnectorg.com`.)
 4. Submit a test enquiry and verify delivery.
 
-The form will not email anyone until Netlify is configured with a notification recipient. No recipient email has been hardcoded into this repository.
+The intended notification recipient is `aliyu.aminu@apexcareerconnectorg.com`. The form will not email anyone until this address is saved as a form submission notification in the Netlify dashboard.
 
 ## Content notes
 The site uses general service descriptions and does not claim specific clients, vacancies, awards, office locations, licensing, or company history.
