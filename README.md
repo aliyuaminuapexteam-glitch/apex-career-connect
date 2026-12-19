@@ -15,7 +15,7 @@ Open `index.html` in a browser.
 The contact form uses Netlify Forms (`data-netlify="true"`). After the first successful deployment:
 1. Open the site in Netlify.
 2. Confirm the **apex-enquiry** form appears under Forms.
-3. In site settings, add a form submission email notification and enter the intended recipient email address.
+3. In site settings, add a form submission email notification and enter **aliyu.aminu@apexcareerconnectorg.com** as the recipient email address. (Use the exact address `aliyu.aminu@apexcareerconnectorg.com`.)
 4. Submit a test enquiry and verify delivery.
 
 The form will not email anyone until Netlify is configured with a notification recipient. No recipient email has been hardcoded into this repository.
